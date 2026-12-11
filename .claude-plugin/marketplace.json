@@ -1,0 +1,15 @@
+{
+  "name": "armchair-football-league",
+  "description": "The Armchair Football League's plugin for Claude.",
+  "owner": {
+    "name": "Ben Reeves",
+    "url": "https://github.com/Benjamin-Reeves"
+  },
+  "plugins": [
+    {
+      "name": "armchair-football-league",
+      "source": "./",
+      "description": "Ask Claude about the Armchair Football League: managers, rosters, trades, drafts, picks, power rankings and league history."
+    }
+  ]
+}

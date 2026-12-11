@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "afl": {
+      "type": "http",
+      "url": "https://league-mcp-production.up.railway.app/mcp"
+    }
+  }
+}

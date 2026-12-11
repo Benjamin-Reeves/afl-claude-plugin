@@ -1,0 +1,19 @@
+{
+  "name": "armchair-football-league",
+  "version": "1.0.0",
+  "description": "Ask Claude about the Armchair Football League (AFL), a 10-team ESPN fantasy football dynasty league: managers, rosters, trades, draft history, pick ledger, power rankings, standings, head-to-head records and score records. Access is limited to league managers.",
+  "author": {
+    "name": "Ben Reeves",
+    "url": "https://github.com/Benjamin-Reeves"
+  },
+  "homepage": "https://github.com/Benjamin-Reeves/afl-claude-plugin",
+  "repository": "https://github.com/Benjamin-Reeves/afl-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "fantasy-football",
+    "espn",
+    "dynasty",
+    "league"
+  ],
+  "privacyPolicyUrl": "https://v0-fantasy-football-website-seven.vercel.app/privacy"
+}

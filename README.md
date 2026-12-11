@@ -33,7 +33,27 @@ All tools are read-only.
 
 ## Install
 
-From the Claude directory, add **Armchair Football League**. Or, in Claude Code:
+The server URL is `https://league-mcp-production.up.railway.app/mcp`. Each method below asks you to sign in with your AFL account the first time.
+
+### Claude on the web, desktop and mobile
+
+1. Open **Settings → Connectors**.
+2. Find **Armchair Football League** in the directory and select **Connect**. If it is not listed, select **Add custom connector**, enter the name `AFL` and the server URL above, and select **Add**.
+3. Sign in with your AFL account when asked.
+
+Connectors added on the web or desktop also work in the mobile apps.
+
+### Claude Code
+
+Add the server as a connector:
+
+```bash
+claude mcp add --transport http afl https://league-mcp-production.up.railway.app/mcp
+```
+
+Then run `/mcp` in Claude Code, choose `afl` and sign in.
+
+Or install it as a plugin:
 
 ```bash
 claude plugin marketplace add Benjamin-Reeves/afl-claude-plugin

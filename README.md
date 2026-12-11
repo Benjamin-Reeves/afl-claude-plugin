@@ -49,6 +49,6 @@ claude plugin install armchair-football-league@armchair-football-league
 
 ## Privacy and support
 
-Privacy policy: https://v0-fantasy-football-website-seven.vercel.app/privacy
+Privacy policy: https://armchair-football-league.com/privacy
 
 Support: open an issue at https://github.com/Benjamin-Reeves/afl-claude-plugin/issues

@@ -33,7 +33,7 @@ All tools are read-only.
 
 ## Install
 
-The server URL is `https://league-mcp-production.up.railway.app/mcp`. Each method below asks you to sign in with your AFL account the first time.
+The server URL is `https://mcp.armchair-football-league.com/mcp`. Each method below asks you to sign in with your AFL account the first time.
 
 ### Claude on the web, desktop and mobile
 
@@ -48,7 +48,7 @@ Connectors added on the web or desktop also work in the mobile apps.
 Add the server as a connector:
 
 ```bash
-claude mcp add --transport http afl https://league-mcp-production.up.railway.app/mcp
+claude mcp add --transport http afl https://mcp.armchair-football-league.com/mcp
 ```
 
 Then run `/mcp` in Claude Code, choose `afl` and sign in.
